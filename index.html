@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Resume</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Resume of Your Name — Cloud, DevOps, and Backend enthusiast." />
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>Cloud & DevOps Enthusiast | AWS Free-Tier Projects | India</p>
+    <nav aria-label="Quick links">
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="summary">
+      <h2>Summary</h2>
+      <p>Beginner in cloud computing building hands-on projects with AWS free tier. Interested in serverless, IaC, and CI/CD.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>AWS (S3, CloudFront, Lambda, API Gateway, DynamoDB)</li>
+        <li>Git & GitHub, CI/CD basics</li>
+        <li>HTML, CSS, JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article>
+        <h3>Cloud Resume Challenge</h3>
+        <p>Static resume hosted on S3 + CloudFront with a serverless visitor counter (Lambda + API Gateway + DynamoDB).</p>
+        <p><strong>Visitors:</strong> <span id="visitor-count">—</span></p>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p>B.Tech / B.E in Computer Science (Year) — College/University, Location</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li>Email: you@example.com</li>
+        <li>GitHub: <a href="https://github.com/your-username">your-username</a></li>
+        <li>LinkedIn: <a href="#" rel="noopener">Your LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <small>© <span id="year"></span> Your Name</small>
+  </footer>
+
+  <script>
+    // Small enhancement: auto year + placeholder for Day 5 API call
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // We'll fill #visitor-count via API later.
+  </script>
+</body>
+</html>
